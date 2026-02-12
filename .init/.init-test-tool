@@ -1,0 +1,4 @@
+{
+    "command": "pytest",
+    "working_directory": "/home/kavia/workspace/code-generation/automatics-mcp-server-integration-281278-281292/automatics_backend_server"
+}
